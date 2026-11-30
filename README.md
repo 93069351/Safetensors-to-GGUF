@@ -4,6 +4,14 @@
 
 作者：**By忧伤沙漏-QQ:986822925**
 
+## 下载（Windows 免安装）
+
+现成程序在 Releases 页：[v1.2.0 单文件版](https://github.com/93069351/Safetensors2GGUF/releases/latest) → `Safetensors2GGUF-v1.2.0.exe`（153.5 MiB）
+
+- 免安装、免 Python：首次运行自动解压到 `%LOCALAPPDATA%\Safetensors2GGUF\v1.2.0`（约 90 秒 / 623 MB），之后秒开
+- SHA256：`FF5405AC67AB74A2D7A91DC81355F49D8E3959367F5C7A8E918C4D0CEACBFF0C`
+- 未做代码签名，SmartScreen 提示时选「更多信息 → 仍要运行」
+
 ![单模型转换](preview/单模型转换.png)
 
 ## 功能
